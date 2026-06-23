@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"open_dialogue",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"open_dialogue",
+  "parent":{
+    "name":"script",
+    "path":"folders/script.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

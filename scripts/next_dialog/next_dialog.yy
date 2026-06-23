@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"next_dialog",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"next_dialog",
+  "parent":{
+    "name":"script",
+    "path":"folders/script.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
